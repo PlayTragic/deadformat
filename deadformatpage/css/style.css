@@ -1,13 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Anta&family=Nanum+Gothic+Coding:wght@400;700&family=Nanum+Gothic:wght@400;700;800&display=swap');
+
 :root{
     --color-bg: #10110B;
     --color-text: #F0EBDD;
     --color-accent: #D2FF28;
+    --color-accent-soft: #B5D65A;
     --color-muted: #292A22;
+    --font-display: 'Anta', sans-serif;
+    --font-mono: 'Nanum Gothic Coding', monospace;
+    --font-body: 'Nanum Gothic', sans-serif;
 }
 *{
     box-sizing: border-box;
 }
 body{
+    font-family: var(--font-body);
     margin:0;
     background-color: var(--color-bg);
     color: var(--color-text);
@@ -24,7 +31,9 @@ header a{
     text-decoration: none;
     color: var(--color-text);
 }
-
+.accentTxt{
+    color: var(--color-accent-soft);
+}
 #header{
     display: flex;
     align-items: center;
@@ -32,11 +41,12 @@ header a{
 }
 #headerLogo{
     font-size: 1.5rem;
-    font-weight: bold;
+    font-weight: 800;
 }
 #headerSubtext{
     font-size: 0.9rem;
-    color: var(--color-accent);
+    color: var(--color-accent-soft);
+    font-family: var(--font-display)
 }
 header ul#navLink{
     display: flex;
@@ -90,3 +100,74 @@ section.contentSection{
         padding: 1rem;
     }
 }
+#home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem 0;
+    background-color: transparent;
+    height: 20vh;
+}
+#home h1{
+    font-size: 3.5rem;
+    margin: 0.5rem 0;
+    color: var(--color-accent);
+    text-align: center;
+    font-family: var(--font-display);
+}
+.tagline{
+    font-size: 1.2rem;
+    margin: 0.2rem 0;
+    text-align: center;
+    font-family: var(--font-mono);
+}
+#tagline1{
+    color: var(--color-accent-soft);
+    text-decoration: line-through;
+    font-style: italic;
+    font-size: 1rem;
+}
+#abouttitle{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#setupInitialized{
+    font-size: 0.75rem;
+    color: var(--color-accent-soft);
+    font-style: italic;
+    font-family: var(--font-mono);
+}
+#info{
+    border: 1px solid var(--color-accent-soft);
+    padding: 0.5rem 1rem;
+    list-style: '>' outside;
+}
+#info li{
+    padding: 0.1rem ;
+    padding-left: 0.5rem;
+    font-family: var(--font-mono);
+}
+#info li::marker{
+    color: var(--color-accent-soft);
+}
+#currentList{
+    list-style: none;
+    padding: 0.5rem 1rem;
+}
+#currentList li{
+    font-family: var(--font-mono);
+    padding: 0.1rem ;
+    padding-left: 0.5rem;
+}
+.accentBox{
+    background-color: var(--color-accent-soft);
+    color: var(--color-bg);
+    padding: 0.2rem 0.5rem;
+    display: inline-block;
+    font-weight:700;
+}
+/* todo: adjust home height on mobile */
