@@ -2,7 +2,6 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <title>DEAD4MAT</title>
         <meta name="description" content="personal archive for DEAD4MAT">
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,6 +17,7 @@
         <ul id="navLink">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
+            <li><a href="#interest">Interests</a></li>
             <li><a href="#works">Works</a></li>
             <li><a href="#archive">Archive</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -25,8 +25,8 @@
     </nav>
     <div id="control">
         <div id="toggleLink">
-            <button id="themeBtn">&#128261; &#128262;</button>
-            <button id="langBtn">&#127472;&#127479; &#127760; </button>
+            <button id="themeBtn" aria-label="Toggle theme">&#128261; &#128262;</button>
+            <button id="langBtn" aria-label="Toggle language">&#127472;&#127479; &#127760; </button>
         </div>
     </div>
 </header>
@@ -44,11 +44,11 @@
         </div>
         <div id="aboutContent">
             <h3 class="aboutHead">INTRO</h3>
-        <p>Part digital being, part tinkerer, with an ever-growing collection of interests.</p>
+        <p>Part digital being, part tinkerer, full-time interest hoarder.</p>
 
-<p>With a background in web programming and design, I particularly enjoy the space where the two overlap. I like making things that work well without looking like an afterthought.</p>
+<p>I design things then build them (sometimes I build them and wrestle with design after). Either way, it works well and looks like I meant it.</p>
 
-<p>I tend to follow ideas wherever they lead: making things out of necessity, curiosity, or an idea that won't leave me alone. This usually means exploring unfamiliar interests, starting projects, occasionally revisiting them, and starting more projects than I can reasonably finish.</p>
+<p>I make things out of necessity, curiosity, or because an idea keeps pecking at me. I bite off more than I can chew, then come back for seconds.</p>
 <p>When I'm not doing that, I'm probably listening to music, playing games, or spending an unreasonable amount of time on the internet.</p>
         </div>
         <div id="aboutInfo">
@@ -58,7 +58,7 @@
             <li>LANGUAGES: <span class="accentTxt">[ENGLISH, KOREAN]</span></li>
             <li>FIELDS: <span class="accentTxt">[WEB DEVELOPMENT, DESIGN, VISUAL MEDIA]</span></li>
             <li>TECH: <span class="accentTxt">[HTML, CSS, JAVASCRIPT, PHP]</span></li>
-            <li>APPROACH: <span class="accentTxt">[FUNCTION WITH AESTHETIC, EXPERIMENTATION IS KEY]</span></li>
+            <li>APPROACH: <span class="accentTxt">[FUNCTION + AESTHETIC, EXPERIMENTATION IS KEY]</span></li>
         </ul>
         </div>
         <div id="status">
@@ -71,61 +71,106 @@
         </div>
     </section>
     <section class="contentSection" id="interest">
-                    <h3 class="InterestHead">INTERESTS</h3>
+                    <h2 class="InterestHead">INTERESTS</h2>
                <div id="interests">
-            <ul id="interestList">
-                <li class="interestItem">MUSIC
-                    <ul class="subInterestList">
-                        <li class="subInterestItem">electronic music: breakcore, happy hardcore, hyperpop</li>
-                        <li class="subInterestItem">Hip-hop: Korean, American</li>
-                        <li class="subInterestItem">Alt Rock: 2000s emo</li>
-            </ul>
-            </li> 
-                <li class="interestItem">GAMING
-                    <ul class="subInterestList">
-                        <li class="subInterestItem">Roguelikes</li>
-                        <li class="subInterestItem">deckbuilders</li>
-                        <li class="subInterestItem">optimization slop</li>
-                        <li class="subInterestItem">numbers go up type shi</li>
-            </ul></li> 
-                <li class="interestItem">INTERNET CULTURE
-                    <ul class="subInterestList">
-                        <li class="subInterestItem">Memes</li>
-                        <li class="subInterestItem">content creation</li>
-                        <li class="subInterestItem">online communities, digital subcultures</li>
-                        <li class="subInterestItem">the ever-changing ecosystem of internet nonsense.</li>
-            </ul></li> 
-                <li class="interestItem">DESIGN
-                    <ul class="subInterestList">
-                        <li class="subInterestItem">web aesthetics</li>
-                        <li class="subInterestItem">grunge / acid graphics</li>
-                        <li class="subInterestItem">playing with textures and typography</li>
-            </ul></li> 
-                <li class="interestItem">DEVELOPMENT
-                    <ul class="subInterestList">
-                        <li class="subInterestItem">web dev</li>
-                        <li class="subInterestItem">little things to make my life mildly bearable</li>
-                        <li class="subInterestItem">time sink projects that will never see the light of day</li>
-            </ul></li> 
-                <li class="interestItem">CREATIVE PURSUITS
-                    <ul class="subInterestList">
-                        <li class="subInterestItem">character and world building</li>
-                        <li class="subInterestItem">writing fics, reviews, anything and everything</li>
-                        <li class="subInterestItem">cooking some bullshit (figuratively and literally)</li>
-            </ul></li> 
-        </ul></div>
+                   <details class="intItem" name="int">
+                       <summary> <span class="intDir">01</span> MUSIC</summary>
+                           <p class="subInterest"><span class="subIntTitle"> Hip-hop</span>
+                            <br>
+                           Korean <span class="subIntEx">(Son Simba, Khundi Panda)</span>, American <span class="subIntEx">(Denzel Curry, Danny Brown)</span>
+                        </p>
+                        <p class="subInterest">
+                           <span class="subIntTitle">Electronic Music</span>
+                           <br>Breakcore <span class="subIntEx">(Goreshit)</span>, Happy Hardcore <span class="subIntEx">(S3RL)</span>, Hyperpop <span class="subIntEx">(SOPHIE)</span>
+                           </p>
+                        <p class="subInterest">
+                           <span class="subIntTitle">Alt Rock</span>
+                           <br>
+                           2000s emo <span class="subIntEx">(Panic! at the Disco, Fall Out Boy, Paramore)</span>
+                           </p>
+                        <p class="subInterest">
+                           <span class="subIntTitle">Etc</span>
+                           <br>anything experimental/electronic with fast drums <span class="subIntEx">(Machine Girl)</span>, soundtrack for a teenage youth rebellion fever dream <span class="subIntEx">(Two Door Cinema Club)</span>, something that gets the gays going <span class="subIntEx">(Charli XCX)</span>
+                    </p></details>
+                    <details class="intItem" name="int">
+                        <summary> <span class="intDir">02</span> GAMING</summary>
+                        <p class="subInterest">Roguelikes, Deckbuilders, Optimization Slop, Numbers go up type shi</p>
+                        <p class="subInterest">PLAYTIME HALL OF FAME: TERRARIA <span class="subIntEx">600+ hours</span>, The Binding of Isaac <span class="subIntEx">500+ hours</span>, Stardew Valley <span class="subIntEx">300+ hours</span>, Slay the Spire <span class="subIntEx">200+ hours</span></p>
+                        </details>
+                    <details class="intItem" name="int">
+                        <summary> <span class="intDir">03</span> INTERNET CULTURE</summary>
+                        <p class="subInterest">Memes, Content Creation, Online Communities, Digital Subcultures, The Ever-changing Ecosystem of Internet Nonsense, Things you only find with unrestricted internet access as a child</p>
+                        </details>
+                    <details class="intItem" name="int">
+                        <summary> <span class="intDir">04</span> DESIGN</summary>
+                        <p class="subInterest">Webcore, grunge aesthetic, acid graphics, playing with textures and typography, dithering, neon green + black, grids</p>
+                        </details>
+                    <details class="intItem" name="int">
+                        <summary> <span class="intDir">05</span> DEVELOPMENT</summary>
+                        <p class="subInterest">Web dev, little things to make my life mildly bearable, time sink projects that will never see the light of day, coding the old fashioned way <span class="subIntEx">(Stack Overflow, MDN Web Docs, W3Schools save me)</span></p>
+                        </details>
+                    <details class="intItem" name="int">
+                        <summary> <span class="intDir">06</span> CREATIVE PURSUITS</summary>
+                        <p class="subInterest">Character and world building, Writing <span class="subIntEx">(fics, reviews, anything and everything)</span>, Cooking some bullshit <span class="subIntEx">(figuratively and literally)</span></p>
+                        </details>
+                        <!-- maybe a section for stamps or userboxes bc this looks really empty  -->
+        </div>
     </section>
         </div>
     <section class="contentSection" id="works">
-        <h2>h2text</h2>
-        <article class="workItem">
-            <h3>h3text</h3>
-            <p>placeholder text</p>
-        </article>
-        <article class="workItem">
-            <h3>h3text</h3>
-            <p>placeholder text</p>
-        </article>
+        <h2 class="worksHead">WORKS</h2>
+        <div id="worksCont" >
+            <div id="notepad">
+                <div id="notepadTitle">WORKS.txt</div>
+                <div id="notepadContent">
+                    <div class="worksIntro">
+                    A smattering of works, unfinished projects, and experiments by yours truly.
+                    <br> <br>
+                    Ranging from logos, physical media, to whatever I can make look good.
+                    <br>
+                    Questionable creative decisions are plentiful, obscure references are mandatory.
+                    <br><br>
+                    Select a project for inspection.
+                    </div>
+                    <div class="legendBlurb">
+                        A Tale About the Legend - Cassette
+                        <br><br>
+                        Physical Media Design / 2022
+                        <br><br>
+                        Cassette design for my favorite album of 2022.
+                        <br>
+                        A 'double' concept pairing x-rays and old Korean books. Contrast between new and old, black and white, experimental and traditional.
+                        <br>
+                        <a href="">[PERSONAL POST]</a> <a href="">[DESIGN ACCOUNT POST]</a>
+                    </div>
+                </div>
+            </div>
+            <div id="iconCont">
+                <button type="button" class="projectIcon" id="legend">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Windows_95_PROPERTIES.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="placeholder">
+                    <span class="iconTitle">legend.zip</span>
+                </button>
+                <button type="button" class="projectIcon" id="ex2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Windows_95_PROPERTIES.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="placeholder">
+                    <span class="iconTitle">placeholder.zip</span>
+                </button>
+            </div>
+            <div id="projectWin">
+                <div class="projectTitle">legend.png <button class="closeButton">X</button></div>
+                <div class="projectContent">
+                    <div class="projectMainImg">
+                    <img src="assets/KakaoTalk_20261229_124645015_05.jpg" alt="legend_main" class="mainImg">
+                    </div>
+                    <div class="projectThumb">
+                        <img src="assets/KakaoTalk_20261229_124645015_05.jpg" alt="legend_thumb_1" class="thumbImg thSelected">
+                        <img src="assets/KakaoTalk_20261229_124645015_03.jpg" alt="legend_thumb_1" class="thumbImg">
+                        <img src="assets/KakaoTalk_20261229_124645015_04.jpg" alt="legend_thumb_1" class="thumbImg">
+                        <img src="assets/KakaoTalk_20261229_124645015_07.jpg" alt="legend_thumb_1" class="thumbImg">
+                        <img src="assets/KakaoTalk_20261229_124645015.jpg" alt="legend_thumb_1" class="thumbImg">
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
     <div class="doubleSection">
     <section class="contentSection" id="archive">
@@ -157,7 +202,7 @@
 </div>
 </main>
         <footer>
-            copyright &copy; 2026 DEAD4MAT. All rights reserved.
+            &copy; 2026 DEAD4MAT. EVERYTHING HERE IS MINE EXCEPT WHEN IT ISN'T.
             <span id="footerSubtext">ONLINE SINCE 2026</span>
         </footer>
         <script src="js/main.js" defer></script>
