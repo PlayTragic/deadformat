@@ -1,5 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Anta&family=Nanum+Gothic+Coding:wght@400;700&family=Nanum+Gothic:wght@400;700;800&display=swap');
-
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
 :root{
     --color-bg: #10110B;
     --color-text: #F0EBDD;
@@ -93,8 +99,13 @@ section.contentSection{
     grid-template-columns: 1fr 1fr;
     gap: 0 1rem ;
 }
+.doubleSectionThird{
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 0 1rem ;
+}
 @media (max-width: 768px){
-    .doubleSection{
+    .doubleSection, .doubleSectionThird{
         grid-template-columns: 1fr;
     }
     section.contentSection{
@@ -307,11 +318,14 @@ section.contentSection{
 .projectContent{
     padding: 1rem;
     background-color: var(--color-muted);
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
 }
 .projectMainImg img{
     display: block;
     width: 100%;
-    height: 400px;
+    max-height: 70vh;
     object-fit: contain;
     margin-bottom: 1rem;
 }
@@ -320,6 +334,7 @@ section.contentSection{
     flex-wrap: wrap;
     gap: 0.3rem;
     justify-content: center;
+    flex-direction: column;
 }
 .projectThumb img{
     width: 80px;
@@ -345,13 +360,129 @@ section.contentSection{
     color:var(--color-accent-soft);
     font-family: var(--font-mono);
 }
-.legendBlurb{
+.projectBlurb{
     display: none;
+    white-space: pre-line;
 }
 .isOpen  .worksIntro{
     display: none;
 }
-.isOpen  .legendBlurb{
+.isOpen  .projectBlurb{
     display: block;
 }
-/* todo: adjust home height on mobile */
+#archive{
+    background-color: transparent;
+}
+
+.albumItem{
+    max-width: 35rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 1rem;
+    grid-template-areas: 'albumbox albumbox' 'albumexinfo albumfav' 'reviewbox reviewbox';
+    font-family: var(--font-mono);
+}
+.albumItem > div {
+    background-color: var(--color-muted);
+    padding: 0.3rem;
+}
+.albumItem > div p{
+    margin:0;
+}
+.albumBox{
+    grid-area: albumbox;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.albumExInfo{
+    grid-area: albumexinfo;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.3rem;
+}
+.albumFav{
+    grid-area: albumfav;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+}
+.reviewBox{
+    grid-area: reviewbox;
+    display: flex;
+    align-items: center;
+    gap: 1rem
+}
+.albumArt{
+    display: flex;
+    width: 25%;
+    align-items: center;
+}
+.albumArt img{
+    aspect-ratio: 1;
+    object-fit: cover;
+    width: 100%;
+}
+.reviewIcon{
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+}
+.reviewIcon span{
+    width: 100%;
+    text-align: center;
+    font-size: 3.5rem;
+    color:var(--color-accent);
+}
+.albumInfo{
+    margin: 1rem;
+    padding: 1rem;
+    flex: 1;
+    text-align: center;
+}
+
+.albumName{
+    font-size:2rem;
+    font-weight: 700;
+    letter-spacing: 0.1rem;
+    color: var(--color-accent);
+}
+.albumArtist{
+    font-size:1.5rem;
+}
+.release{
+    font-size: 1.1rem;
+}
+.genre{
+    color: var(--color-accent-soft);
+}
+.trackTitle{
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.trackLyric{
+    text-align: center;
+    font-size: 0.8rem;
+    line-height: 1rem;
+    word-break: keep-all;
+        color: var(--color-accent-soft);
+}
+.reviewText{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+}
+.reviewVerdict{
+    color: var(--color-accent-soft);
+    font-weight: 700;
+}
+.reviewContent{
+    text-align: left;
+}
