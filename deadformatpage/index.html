@@ -6,7 +6,7 @@
         <meta name="description" content="personal archive for DEAD4MAT">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=autorenew" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
     </head>
     <body>
 <header>
@@ -26,8 +26,8 @@
     </nav>
     <div id="control">
         <div id="toggleLink">
-            <button id="themeBtn" aria-label="Toggle theme">&#128261; &#128262;</button>
-            <button id="langBtn" aria-label="Toggle language">&#127472;&#127479; &#127760; </button>
+            <button id="themeBtn" aria-label="Toggle theme">🌑</button>
+            <button id="langBtn" aria-label="Toggle language"> &#127760; </button>
         </div>
     </div>
 </header>
@@ -114,8 +114,17 @@
                         <summary> <span class="intDir">06</span> CREATIVE PURSUITS</summary>
                         <p class="subInterest">Character and world building, Writing <span class="subIntEx">(fics, reviews, anything and everything)</span>, Cooking some bullshit <span class="subIntEx">(figuratively and literally)</span></p>
                         </details>
-                        <!-- maybe a section for stamps or userboxes bc this looks really empty  -->
-        </div>
+            
+                    </div>
+                    <div class="stampCol">
+                        <img src="https://blinkies.cafe/b/display/0138-greenglow.gif" alt="I Glow in the Dark blinkie" class="stamp">
+                        <img src="https://media.thuvien.org/photo/58877/image/57ed6beed9b4014bf657a3c994402188.png" alt="going online to act silly stamp" class="stamp">
+                        <img src="https://media.thuvien.org/photo/58965/image/3ab41f905c9bd4c57726c1b64a19c03a.gif" alt="Scott the Woz blinkie" class="stamp">
+                        <img src="https://media.thuvien.org/photo/7212/image/daff8eea8f0ea222b1576c00b0036e6c.gif" alt="i love chilling in bed blinkie" class="stamp">
+                        <img src="https://media.thuvien.org/photo/16563/image/84d9b251dd87417735a5b46a7db6eb8c.gif" alt="i miss xp button" class="stamp">
+                        <img src="https://media.thuvien.org/photo/56993/image/4b30e3f836ad41ba79e3164f18d2f7bf.gif" alt="jerma walk stamp" class="stamp">
+                        <img src="https://media.thuvien.org/photo/20159/image/5398d20fbdf011eef33a7afa96cea8b1.png" alt="i still buy cds stamp" class="stamp">
+                    </div>
     </section>
         </div>
     <section class="contentSection" id="works">
@@ -148,7 +157,7 @@
                 </button>
             </div>
             <div id="projectWin">
-                <div class="projectTitle"><span id="projectT">legend.png</span><button class="closeButton">X</button></div>
+                <div class="projectTitle"><span id="projectT">legend.png</span><button type="button" class="closeButton">X</button></div>
                 <div class="projectContent">
                     <div class="projectMainImg">
                     <img src="assets/KakaoTalk_20261229_124645015_05.jpg" alt="legend_main" class="mainImg">
@@ -162,39 +171,63 @@
     <div class="doubleSectionThird">
     <section class="contentSection" id="archive">
         <h2>ARCHIVE</h2>
+        <div class="dsCont">
         <article class="albumItem">
             <div class="albumBox">
-                <div class="albumArt"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS55zPjiN7C0Yp7GlCS-ZrWQ-0nuYa7FddcvegQ6JO8torq1dODL40nlsYL&s=10" alt="Khundi Panda - Byproduct"></div>
+                <div class="albumArt"><img></div>
                 <div class="albumInfo">
-                    <p class="albumName">Byproduct</p>
-                    <p class="albumArtist">Khundi Panda</p>
+                    <p class="albumName">Album</p>
+                    <p class="albumArtist">Artist</p>
                 </div>
             </div>
                 <div class="albumExInfo">
-                    <p class="release">2024.05.14</p>
-                    <p class="genre">Korean Hip-Hop</p>
+                    <p class="release">Release Date</p>
+                    <p class="genre">Genre</p>
                 </div>
                 <div class="albumFav">
-                    <p class="trackTitle">Thirst</p>
-                    <p class="trackLyric" lang="ko">'목 막힐 때 이 노래를 틀어줘<br>위로가 될 일은 절대 없어'</p>
+                    <p class="trackTitle">Fav Track</p>
+                    <p class="trackLyric" lang="ko">'Fav Lyric'</p>
                 </div>
                 <div class="reviewBox">
-                    <div class="reviewIcon"><span class="material-symbols-outlined">autorenew</span></div>
+                    <div class="reviewIcon"><span class="material-symbols-outlined">search</span></div>
                     <div class="reviewText">
-                    <p class="reviewTitle">Verdict - <span class="reviewVerdict">Forever on Repeat</span></p>
-                    <p class="reviewContent">This mixtape still brings me back to the worst time of my life. <br> And I'll still never be able to articulate how I truly feel about it.</p> <!--reference to an old review-->
+                    <p class="reviewTitle">Verdict - <span class="reviewVerdict">Short Desc</span></p>
+                    <p class="reviewContent">Review</p> <!--reference to an old review-->
                     </div>
                 </div>
-            
         </article>
+        <div class="albumPicker">
+            <button type="button" class="archiveAlbums" id="archiveByproduct"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS55zPjiN7C0Yp7GlCS-ZrWQ-0nuYa7FddcvegQ6JO8torq1dODL40nlsYL&s=10" alt="Khundi Panda - Byproduct"></button>
+            <button type="button" class="archiveAlbums" id="archiveLegend"><img src="https://i.namu.wiki/i/uDXnH5s69LG49w3a58j7nm8ev5I3_rugqEPYBmN55wVJ8SbZ5vuSy7YZdhZMVF5PerDOLknU4mg8ed1trlBB9g.webp" alt="Son Simba, Viann - A Tale About The Legend"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+        </div>
+        </div>
     </section>
     <section class="contentSection" id="contact">
-        <h2>h2text</h2>
-        <ul id="contactList">
-            <li class="contactItem"><a href="">placeholder contact</a></li>
-            <li class="contactItem"><a href="">placeholder contact</a></li>
-            <li class="contactItem"><a href="">placeholder contact</a></li>
-        </ul>
+        <h2>CONTACT</h2>
+        <div class="contactCont">
+            <div class="contactTerminal">
+                <div class="terminalTitle">C:\DEAD4MAT\CONTACT></div>
+                <div class="terminalContent">
+                    <ul class="contactList">
+                        <li class="contactItem"><a href="https://crepe.cm/ko/@dead4mat"><span class="contactSite">CREPE</span><span class="contactUser">@dead4mat</span><span class="contactExample">Design and coding commissions</span></a></li>
+                        <li class="contactItem"><a href="#"><span class="contactSite">YOUTUBE</span><span class="contactUser">@blank</span><span class="contactExample">Videos about whatever</span></a></li> <!--dont have a youtube setup yet-->
+                       <li class="contactItem"> <a href="#"><span class="contactSite">INSTAGRAM</span><span class="contactUser">@blank</span><span class="contactExample">More archived works</span></a></li><!--same here probably gonna reuse an old account-->
+                        <li class="contactItem"><a href="mailto:deadfourmat@gmail.com"><span class="contactSite">MAIL</span><span class="contactUser">deadfourmat@gmail.com</span><span class="contactExample">Bigger projects perhaps?</span></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="contactLogo">
+                <div class="logoCont">D4M</div>
+            </div>
+        </div>
     </section>
 </div>
 </main>

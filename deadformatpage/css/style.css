@@ -101,17 +101,8 @@ section.contentSection{
 }
 .doubleSectionThird{
     display: grid;
-    grid-template-columns: 3fr 2fr;
+    grid-template-columns: 2fr 3fr;
     gap: 0 1rem ;
-}
-@media (max-width: 768px){
-    .doubleSection, .doubleSectionThird{
-        grid-template-columns: 1fr;
-    }
-    section.contentSection{
-        margin: 0.5rem 0;
-        padding: 1rem;
-    }
 }
 #home{
     display: flex;
@@ -123,7 +114,7 @@ section.contentSection{
     min-height: 20vh;
 }
 #home h1{
-    font-size: 3.5rem;
+    font-size: clamp(2rem, 9vw, 3.5rem);
     margin: 0.5rem 0;
     color: var(--color-accent);
     text-align: center;
@@ -187,7 +178,20 @@ section.contentSection{
 #interest{
     background-color: var(--color-bg);
     border: 1px solid var(--color-mid);
+    display: flex;
+    flex-direction: column;
 }
+.stampCol{
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+}
+.stamp{
+    object-fit: contain;
+    max-width: 150px;
+}
+
 .intItem{
     border: 1px solid var(--color-mid);
     padding: 0.5rem;
@@ -257,7 +261,7 @@ section.contentSection{
 #notepad{
     grid-area: notepad;
 }
-#notepadTitle, .projectTitle{
+#notepadTitle, .projectTitle, .terminalTitle{
     font-size: 1.2rem;
     display: flex;
     justify-content: center;
@@ -319,15 +323,18 @@ section.contentSection{
     padding: 1rem;
     background-color: var(--color-muted);
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     gap: 1rem;
+}
+.projectMainImg{
+    min-width: 0;
 }
 .projectMainImg img{
     display: block;
-    width: 100%;
+    width: auto;
+    max-width: 100%;
     max-height: 70vh;
     object-fit: contain;
-    margin-bottom: 1rem;
 }
 .projectThumb{
     display: flex;
@@ -364,6 +371,10 @@ section.contentSection{
     display: none;
     white-space: pre-line;
 }
+.projectBlurb a{
+    color: var(--color-accent-soft);
+    text-decoration: none;
+}
 .isOpen  .worksIntro{
     display: none;
 }
@@ -373,13 +384,18 @@ section.contentSection{
 #archive{
     background-color: transparent;
 }
-
-.albumItem{
+.dsCont{
+    display: flex;
+    flex-direction: column;
     max-width: 35rem;
-    margin: 0 auto;
+    margin: auto;
+    gap: 1.5rem
+}
+.albumItem{
+    margin: 0;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0.5rem 1rem;
+    gap: 0.5rem;
     grid-template-areas: 'albumbox albumbox' 'albumexinfo albumfav' 'reviewbox reviewbox';
     font-family: var(--font-mono);
 }
@@ -485,4 +501,177 @@ section.contentSection{
 }
 .reviewContent{
     text-align: left;
+}
+.albumPicker{
+    margin: 0;
+    padding: 0.3rem;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    background-color: var(--color-muted);
+}
+.albumPicker button{
+    padding: 0.3rem;
+    overflow: hidden;
+    aspect-ratio: 1;
+    background-color: var(--color-mid);
+    border: var(--color-text) 1px solid;
+    cursor: pointer;
+    &:empty{
+        cursor:default;
+        background: transparent;
+        border: var(--color-mid) 1px dashed;
+    }&:hover{
+        border: var(--color-accent) 2px solid;
+    }
+}
+.albumPicker img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+button.selectedAlbum{
+  --s: 1rem;
+  padding: 0.2rem; 
+  border: 0.2rem solid var(--color-accent);
+  background: transparent;
+  mask:
+    conic-gradient(at var(--s) var(--s),#0000 75%,#000 0)
+     0 0/calc(100% - var(--s)) calc(100% - var(--s)),
+    conic-gradient(#000 0 0) content-box;    
+}
+#contact{
+    background-color: transparent;
+}
+.contactCont{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4,minmax(6rem, auto));
+}
+.contactTerminal{
+    grid-column: 1 / 5;
+    grid-row: 1 / 4;
+}
+.contactLogo{
+    grid-column: 4 / 6;
+    grid-row: 3 / 5;
+}
+.contactCont>div{
+    border: solid 1px var(--color-mid);
+    background-color: var(--color-bg);
+    font-family: var(--font-mono);
+}
+.contactCont div.blankBox{
+    border: none;
+    background-color: transparent;
+}
+.contactList{
+    padding: 0;
+    list-style: none;
+}
+.contactList a{
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    gap: 0.2rem 1rem;
+    color: var(--color-text);
+    text-decoration: none;
+    padding: 0.2rem 0.7rem;
+    &:hover{
+        background-color: var(--color-accent-soft);
+        color: var(--color-bg);
+    }
+}
+.contactSite{
+    grid-row: span 2;
+    font-size: 1.2rem;
+}
+.contactUser{
+    font-weight: 700;
+}
+.contactExample{
+    font-size: 0.7rem;
+}
+
+.logoCont{
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+footer{
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--color-muted);
+    border-top: 1px solid var(--color-accent);
+}
+#footerSubtext{
+    display: block;
+}
+
+
+
+
+@media (max-width: 768px){
+    .doubleSection, .doubleSectionThird, #worksCont{
+        grid-template-columns: 1fr;
+    }
+    section.contentSection{
+        margin: 0.5rem 0;
+        padding: 1rem;
+    }
+    header{
+        display: grid;
+        grid-template-columns: 1fr auto;
+        grid-template-rows: auto auto;
+        padding: 1rem;
+    }
+    header ul#navLink{
+        gap: 0.2rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    ul#navLink li a{
+        padding: 0.2rem 0.5rem;
+    }
+    #header{
+        grid-column: 1;
+        grid-row: 1;
+    }
+    nav{
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+    #control{
+        grid-column: 2;
+        grid-row: 1;
+    }
+    div #toggleLink{
+        gap: 0.25rem;
+    }
+    #toggleLink button{
+        padding: 0.3rem 0.5rem;
+    }
+    #worksCont{
+        grid-template-areas: 'notepad' 'icons';
+    }
+    #worksCont.isOpen{
+        grid-template-areas: 'notepad' 'window' 'icons';
+    }
+    .projectContent{
+        flex-direction: column;
+    }
+    .projectThumb{
+        flex-direction: row;
+        flex-wrap: nowrap;
+        overflow: auto;
+    }
+    .contactCont{
+        display: block;
+    }
+    .contactLogo{
+        display: none;
+    }
+}
+.trackLyric, .reviewContent{
+        white-space: pre-line;
 }
